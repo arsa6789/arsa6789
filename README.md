@@ -24,7 +24,7 @@
 
 </div>
 
-## 🕹️ Character Sheet
+##  Character Sheet
 
 ```text
 ┌──────────────────────────────────────────────────────┐
@@ -43,7 +43,7 @@ I make projects that are **useful, fun and creative**.
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
-## ⚔️ Equipped Tech
+##  Equipped Tech
 
 **Frontend**
 
@@ -57,21 +57,25 @@ I make projects that are **useful, fun and creative**.
 
 <img src="https://skillicons.dev/icons?i=figma,photoshop,git,github,vercel&theme=dark" alt="Design and tools" />
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+**Other**
+
+<img src="https://skillicons.dev/icons?i=linux,docker&theme=dark" alt="Other skills: Linux and Docker" /> <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
 ## 🗡️ Quest Log (Featured Projects)
-
+ 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| 🏨 [**BedNByk**](https://github.com/arsa6789/BedNByk) · [Live](https://bednbyk.vercel.app) | Hotel booking made easy | JavaScript |
+| 🧠 [**HCM-Lite**](https://github.com/arsa6789/HCM-Lite---Hackathon-Project) · [Live](https://hcm-lite-hackathon-project-rust.vercel.app) | AI-assisted HR management for Admin, HR and Employees (hackathon project) | NextJS / Supabase |
+| 📝 [**Scriblepad**](https://github.com/arsa6789/Scriblepad) · [Live](https://scriblepad.netlify.app/) | Lightweight, open-source note-taking app | HTML |
 | 🌸 [**BloomCalendar**](https://github.com/arsa6789/BloomCalendar) | A calendar application with a clean, focused UI | JavaScript / React |
 | 🎥 [**P2P Secure Zoom**](https://github.com/arsa6789/zoom-clone) | Zoom-style video communication project | JavaScript / WebRTC |
-| ⌨️ **ShadowType** | Minimal typing speed test with a clean, distraction-free feel | React |
 | 🎬 [**Remotion Video**](https://github.com/arsa6789/Remotion-video-) | A video made entirely with code | React / Remotion |
 | 🧪 [**Javascript Practice**](https://github.com/arsa6789/Javascript-Practice) | Small projects while levelling up core JavaScript | JavaScript |
-
+ 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
-## 📈 Player Stats
+##  Player Stats
 
 <div align="center">
 
@@ -84,7 +88,7 @@ I make projects that are **useful, fun and creative**.
 
 </div>
 
-### 🐍 Contribution Snake
+###  Contribution Snake
 
 <div align="center">
 
@@ -98,7 +102,7 @@ I make projects that are **useful, fun and creative**.
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
-## 🎮 Side Quests
+##  Side Quests
 
 - 🎮 **Gaming:** Minecraft, plus the Call of Duty MW and Black Ops series
 - 🌑 **Anime:** *The Eminence in Shadow* is my favourite
@@ -107,7 +111,7 @@ I make projects that are **useful, fun and creative**.
 
 <div align="center">
 
-## 🤝 Join My Party
+##  Join My Party
 
 I'm open to **freelance projects** and **junior / full-stack roles**.
 Got an idea, a UI to build or a small web app to ship? Let's talk.
